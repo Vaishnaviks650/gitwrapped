@@ -1,0 +1,84 @@
+# 🎉 gitwrapped
+
+A "Spotify Wrapped" style summary for any git repository. Point it at a repo
+and get a fun, colorful breakdown of your commit habits.
+
+```
+==================================================
+   myproject — Git Wrapped 🎉
+==================================================
+
+Total commits: 342
+First commit: 2024-01-08 "initial commit"
+Most recent commit: 2026-07-01 "fix flaky test"
+Project age: 905 days
+
+📅 Favorite day to commit: Tuesday (78 commits)
+⏰ Favorite hour to commit: 22:00 (54 commits)
+🦉 Night-owl commits (midnight–5am): 23
+📆 Weekend commits: 41 (12.0%)
+🔥 Longest commit streak: 14 days (ending 2025-03-02)
+
+➕ Lines added: 48,213
+➖ Lines removed: 19,884
+Net change: +28,329 lines
+
+💥 Biggest single commit:
+   "big refactor of the auth module" (2024-11-02)
+   +2140 / -980
+
+👥 Top contributors:
+   Alice                ████████████████████ 210
+   Bob                  ████████░░░░░░░░░░░░ 88
+
+📁 Most-touched files:
+   src/index.js                            ████████████████████ 44
+   README.md                                ██████████░░░░░░░░░░ 22
+
+Average commit message length: 34.2 characters
+==================================================
+```
+
+## Requirements
+
+- Python 3.7+
+- `git` installed and on your `PATH`
+- No third-party packages required — pure standard library
+
+## Usage
+
+```bash
+# Run on the current directory
+python gitwrapped.py
+
+# Run on a specific repo
+python gitwrapped.py /path/to/repo
+
+# Filter by a specific author
+python gitwrapped.py /path/to/repo --author "Alice"
+```
+
+## What it shows
+
+- Total commits and project age
+- Favorite day of week / hour of day to commit
+- "Night owl" commits (midnight–5am)
+- Weekend commit percentage
+- Longest daily commit streak
+- Lines added / removed / net change
+- Biggest single commit (by lines changed)
+- Top contributors
+- Most-touched files
+- Average commit message length
+
+## Ideas for extending it
+
+- Export the summary as a shareable PNG/SVG card
+- Add a `--json` flag for machine-readable output
+- Compare stats year-over-year
+- Add an emoji/mood score based on commit message sentiment
+- Publish to PyPI so people can `pip install gitwrapped` and run it anywhere
+
+## License
+
+MIT — do whatever you want with it.
